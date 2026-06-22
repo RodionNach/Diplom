@@ -1,0 +1,14 @@
+*~
+*.aux
+*.dvi
+*.log
+*.toc
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.xdv
+*.lop
+*.lpc
+*.pdf
+!main.pdf

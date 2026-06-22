@@ -1,0 +1,58 @@
+\appendix{Фрагменты исходного кода клиентской части}
+
+Ниже приведены фрагменты основных файлов клиентской части информационной системы.
+
+Конфигурация клиента TanStack Query (src/lib/query-client.ts)
+\lstinputlisting[frame=none]{listings/query-client.ts}
+
+\newpage
+Контекст отчётного месяца (src/lib/month-context.tsx)
+\lstinputlisting[frame=none]{listings/month-context.tsx}
+
+\newpage
+Контекст темы оформления (src/lib/theme-context.tsx)
+\lstinputlisting[frame=none]{listings/theme-context.tsx}
+
+\newpage
+Дизайн-система: токены и примитивные компоненты (src/components/shared/ui.tsx)
+\lstinputlisting[frame=none]{listings/ui.tsx}
+
+\newpage
+Компонент состояний запроса (src/components/shared/query-state.tsx)
+\lstinputlisting[frame=none]{listings/query-state.tsx}
+
+\newpage
+Диалог подтверждения действия (src/components/shared/confirm-dialog.tsx)
+\lstinputlisting[frame=none]{listings/confirm-dialog.tsx}
+
+\newpage
+Компонент справочника: форма и таблица (src/components/references/reference-section.tsx)
+\lstinputlisting[frame=none]{listings/reference-section.tsx}
+
+\newpage
+Визуализация прогноза доходов и расходов (src/components/forecast/forecast-overview.tsx)
+\lstinputlisting[frame=none]{listings/forecast-overview.tsx}
+
+\ifВКР{
+\newpage
+\addcontentsline{toc}{section}{На отдельных листах (CD-RW в прикрепленном конверте)}
+\noindent
+\begin{tabular}{p{5.8cm}C{4.8cm}C{4.8cm}}
+   Автор ВКР & \lhrulefill{\fill} & \fillcenter\Автор \\
+            \setarstrut{\footnotesize}
+           & \footnotesize{(подпись, дата)} & \\
+            \restorearstrut
+   Руководитель ВКР & \lhrulefill{\fill} & \fillcenter\Руководитель \\
+            \setarstrut{\footnotesize}
+           & \footnotesize{(подпись, дата)} & \\
+            \restorearstrut
+   Нормоконтроль & \lhrulefill{\fill} & \fillcenter\Нормоконтроль \\
+            \setarstrut{\footnotesize}
+           & \footnotesize{(подпись, дата)} & \\
+            \restorearstrut
+\end{tabular}
+\vskip 2cm
+\begin{center}
+\textbf{Место для диска}
+\end{center}
+}\fi
